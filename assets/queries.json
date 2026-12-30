@@ -1,0 +1,12 @@
+{
+ "sketchfab": {
+  "graphite-pencil": "pencil", "colored-pencils": "colored pencils", "mechanical-pencil": "mechanical pencil",
+  "charcoal": "charcoal drawing stick", "fineliner-pen": "fineliner pen", "dip-pen": "dip pen nib",
+  "fountain-pen": "fountain pen", "paint-brush": "paint brush artist", "palette": "painting palette",
+  "watercolor": "watercolor paint set", "paint-tube": "paint tube", "eraser": "eraser",
+  "sharpener": "pencil sharpener", "sketchbook": "sketchbook", "desk-lamp": "desk lamp",
+  "coffee-mug": "coffee mug", "plant": "potted plant desk", "books": "old books"
+ },
+ "polyhaven_textures": ["wood_table_001", "wood_table_worn", "wooden_table_02", "fabric_pattern_05"],
+ "polyhaven_search": ["table", "mug", "plant", "book", "lamp", "brush", "pencil"]
+}
