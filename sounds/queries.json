@@ -1,0 +1,11 @@
+{
+  "pencil-long-lines": {"q": "pencil drawing", "max": 8},
+  "pencil-shading": {"q": "pencil shading", "max": 6},
+  "pencil-scribble": {"q": "pencil scribble", "max": 6},
+  "pencil-writing": {"q": "pencil writing paper", "max": 8},
+  "eraser": {"q": "eraser rubbing paper", "max": 5},
+  "paper": {"q": "paper rubbing", "max": 4},
+  "pencil-down": {"q": "pencil put down table", "max": 4},
+  "music-piano": {"q": "calm piano", "max": 8, "min_seconds": 40},
+  "music-ambient": {"q": "soft ambient music", "max": 6, "min_seconds": 40}
+}

@@ -1,0 +1,31 @@
+name: Fetch sounds
+
+# CC0 audio only, so it is fine to keep in this public repo.
+# Runs when the query list or script changes, or by hand from the Actions tab.
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - sounds/queries.json
+      - tools/fetch_sounds.py
+      - .github/workflows/fetch-sounds.yml
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-sounds
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/fetch_sounds.py
+      - name: Commit the sounds
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add sounds/library
+          git diff --cached --quiet || { git commit -m "Add fetched CC0 sounds"; git push; }
